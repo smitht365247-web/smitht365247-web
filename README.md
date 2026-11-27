@@ -22,3 +22,18 @@ Storefront: **[smitht365.gumroad.com](https://smitht365.gumroad.com)**
 | **Windows 11 Privacy** | [Bloat, Telemetry & Privacy Scanner](https://github.com/smitht365247-web/windows11-bloat-privacy-scanner) ([Gumroad](https://smitht365.gumroad.com/l/fydryu)) | [Safe Debloat & Telemetry Tuner ($19)](https://smitht365.gumroad.com/l/cnsts) |
 
 All free scanners are 100% read-only, offline, and run on stock Windows PowerShell 5.1 with zero installs.
+
+### Portable Windows 11 PowerShell 5.1 Toolkits (Zero Python / Zero Docker)
+
+All free scanners in this profile are MIT-licensed and 100% read-only. Ready-to-unzip packages (and paid Pro companion toolkits with dry-run previews, `YES` confirmation gates, and rollback backups) are available on Gumroad:
+
+- **Win11 Local AI Storage Auditor (Free $0+):** [Download ZIP](https://smitht365.gumroad.com/l/zhagpn?utm_source=github&utm_medium=profile&utm_campaign=github_profile)
+- **Ollama Hardware & Model Fit Checker (Free $0+):** [Download ZIP](https://smitht365.gumroad.com/l/rkhkom?utm_source=github&utm_medium=profile&utm_campaign=github_profile)
+- **AI Coding Agent & MCP Config Health Scanner (Free $0+):** [Download ZIP](https://smitht365.gumroad.com/l/ofxozx?utm_source=github&utm_medium=profile&utm_campaign=github_profile)
+- **Complete 6-in-1 PowerShell Suite (All-Access — $49, or $39.20 with code `GITHUB20`):** [Get the Suite](https://smitht365.gumroad.com/l/pkbvs?utm_source=github&utm_medium=profile&utm_campaign=github_profile)
+
+
+
+
+
+
