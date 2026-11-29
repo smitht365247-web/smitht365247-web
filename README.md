@@ -1,39 +1,19 @@
-# Windows 10/11 Portable PowerShell Toolkits
+# Win11 Local AI, Backup & Privacy PowerShell 5.1 Suite
 
-**Zero-install, 100% offline, MIT-licensed PowerShell 5.1+ utilities** for local AI (Ollama, Whisper, MCP coding agents), SHA-256 backup integrity, and reversible Windows privacy hardening. No Python, Docker, or cloud accounts required.
+**100% Offline · Zero Python/Node/Docker · Pure Stock Windows 10/11 PowerShell 5.1 · MIT Open-Source Scanners**
 
-Storefront: **[smitht365.gumroad.com](https://smitht365.gumroad.com)**
+Every free diagnostic utility below is read-only, runs from a double-clickable `.bat` launcher, and ships with verified SHA-256 release checksums.
 
-## Flagship Bundles (Best Value)
-| Bundle | Includes | Savings | Link |
+| Free MIT Scanner | What It Audits (100% Read-Only) | Source Repo | Portable `$0+` ZIP |
 | :--- | :--- | :--- | :--- |
-| **3-in-1 Local AI & Agent Builder Suite** | Ollama Command Center + Local Whisper Batch Studio + MCP Config Manager | **Save $28 (49% off)** (`$29` vs. `$57`) | [Get Bundle ($29)](https://smitht365.gumroad.com/l/pfsgkz) |
-| **2-in-1 Backup, SHA-256 & Drive Health Suite** | SHA-256 Backup & Dedup Toolkit + Automated DriveSync & SMART Auditor | **Save $5** (`$29` vs. `$34`) | [Get Bundle ($29)](https://smitht365.gumroad.com/l/hvprmw) |
+| **Ollama Hardware & Model Fit Checker** | 64-bit VRAM, live free RAM, `OLLAMA_MODELS` disk space & GGUF quant fit | [GitHub](https://github.com/smitht365247-web/windows11-ollama-hardware-fit-checker) | [Gumroad ($0+)](https://smitht365.gumroad.com/l/rkhkom?utm_source=github&utm_medium=readme&utm_campaign=ollama_fit) |
+| **MCP Agent Config Health Scanner** | All 7 Windows MCP JSON/JSONC paths (Claude, Cursor, Windsurf, VS Code, Cline) | [GitHub](https://github.com/smitht365247-web/windows11-mcp-agent-config-scanner) | [Gumroad ($0+)](https://smitht365.gumroad.com/l/ofxozx?utm_source=github&utm_medium=readme&utm_campaign=mcp_scanner) |
+| **Local AI Storage Auditor** | Maps Ollama, Hugging Face, Whisper & PyTorch caches into Excel CSV (`>=2GB` blobs) | [GitHub](https://github.com/smitht365247-web/Win11-Local-AI-Storage-Auditor) | [Gumroad ($0+)](https://smitht365.gumroad.com/l/zhagpn?utm_source=github&utm_medium=readme&utm_campaign=storage_auditor) |
+| **Secret & Hardcoded Path Leak Scanner** | Catches API keys & `C:\Users\...` paths pre-push with masked output + CI exit codes | [GitHub](https://github.com/smitht365247-web/Win11-Secret-Path-Leak-Scanner) | [Gumroad ($0+)](https://smitht365.gumroad.com/l/aaymt?utm_source=github&utm_medium=readme&utm_campaign=secret_leak) |
+| **Local Whisper Preflight Checker** | 64-bit VRAM, FFmpeg/Whisper binaries & CPU vs. CUDA model tier fit | [GitHub](https://github.com/smitht365247-web/windows11-whisper-preflight-checker) | [Gumroad ($0+)](https://smitht365.gumroad.com/l/inttob?utm_source=github&utm_medium=readme&utm_campaign=whisper_preflight) |
+| **Bloat, Telemetry & Privacy Scanner** | Read-only DiagTrack, telemetry policy, Advertising ID & startup posture report | [GitHub](https://github.com/smitht365247-web/windows11-bloat-privacy-scanner) | [Gumroad ($0+)](https://smitht365.gumroad.com/l/fydryu?utm_source=github&utm_medium=readme&utm_campaign=bloat_privacy) |
+| **Single-Folder SHA-256 Hash Checker** | Drag-and-drop folder hash manifest to UTF-8 CSV (handles spaces, `[brackets]`, drive roots) | [GitHub](https://github.com/smitht365247-web/windows11-sha256-hash-checker) | [Gumroad ($0+)](https://smitht365.gumroad.com/l/olkmxs?utm_source=github&utm_medium=readme&utm_campaign=sha256_checker) |
 
-## Free Open-Core Scanners -> Paid Pro Toolkits
-| Category | Free Scanner (GitHub + `$0+` Gumroad) | Paid Pro Toolkit (Gumroad) |
-| :--- | :--- | :--- |
-| **Ollama / Local LLMs** | [Ollama Hardware & Model Fit Checker](https://github.com/smitht365247-web/windows11-ollama-hardware-fit-checker) ([Gumroad](https://smitht365.gumroad.com/l/rkhkom)) | [Ollama 1-Click Command Center ($19)](https://smitht365.gumroad.com/l/lfbyfh) |
-| **Local AI Disk Space** | [Local AI Storage Auditor](https://github.com/smitht365247-web/Win11-Local-AI-Storage-Auditor) ([Gumroad](https://smitht365.gumroad.com/l/zhagpn)) | [Ollama 1-Click Command Center ($19)](https://smitht365.gumroad.com/l/lfbyfh) |
-| **MCP / AI Coding Agents** | [MCP Config Health Scanner](https://github.com/smitht365247-web/windows11-mcp-agent-config-scanner) ([Gumroad](https://smitht365.gumroad.com/l/ofxozx)) | [MCP Config, Profile & Backup Manager ($19)](https://smitht365.gumroad.com/l/azwibq) |
-| **Code & Secret Hygiene** | [Secret & Path Leak Scanner](https://github.com/smitht365247-web/Win11-Secret-Path-Leak-Scanner) ([Gumroad](https://smitht365.gumroad.com/l/aaymt)) | [MCP Config, Profile & Backup Manager ($19)](https://smitht365.gumroad.com/l/azwibq) |
-| **Local Whisper Audio** | [Local Whisper Preflight Checker](https://github.com/smitht365247-web/windows11-whisper-preflight-checker) ([Gumroad](https://smitht365.gumroad.com/l/inttob)) | [Whisper Batch Transcriber Studio ($19)](https://smitht365.gumroad.com/l/hyijza) |
-| **Backup & Data Integrity** | [Single-Folder SHA-256 Hash Checker](https://github.com/smitht365247-web/windows11-sha256-hash-checker) ([Gumroad](https://smitht365.gumroad.com/l/olkmxs)) | [SHA-256 Backup & Dedup ($15)](https://smitht365.gumroad.com/l/skwuly) / [DriveSync Auditor ($19)](https://smitht365.gumroad.com/l/jeuxqk) |
-| **Windows 11 Privacy** | [Bloat, Telemetry & Privacy Scanner](https://github.com/smitht365247-web/windows11-bloat-privacy-scanner) ([Gumroad](https://smitht365.gumroad.com/l/fydryu)) | [Safe Debloat & Telemetry Tuner ($19)](https://smitht365.gumroad.com/l/cnsts) |
-
-All free scanners are 100% read-only, offline, and run on stock Windows PowerShell 5.1 with zero installs.
-
-### Portable Windows 11 PowerShell 5.1 Toolkits (Zero Python / Zero Docker)
-
-All free scanners in this profile are MIT-licensed and 100% read-only. Ready-to-unzip packages (and paid Pro companion toolkits with dry-run previews, `YES` confirmation gates, and rollback backups) are available on Gumroad:
-
-- **Win11 Local AI Storage Auditor (Free $0+):** [Download ZIP](https://smitht365.gumroad.com/l/zhagpn?utm_source=github&utm_medium=profile&utm_campaign=github_profile)
-- **Ollama Hardware & Model Fit Checker (Free $0+):** [Download ZIP](https://smitht365.gumroad.com/l/rkhkom?utm_source=github&utm_medium=profile&utm_campaign=github_profile)
-- **AI Coding Agent & MCP Config Health Scanner (Free $0+):** [Download ZIP](https://smitht365.gumroad.com/l/ofxozx?utm_source=github&utm_medium=profile&utm_campaign=github_profile)
-- **Complete 6-in-1 PowerShell Suite (All-Access — $49, or $39.20 with code `GITHUB20`):** [Get the Suite](https://smitht365.gumroad.com/l/pkbvs?utm_source=github&utm_medium=profile&utm_campaign=github_profile)
-
-
-
-
-
-
+> **Need automated, reversible Pro execution?**  
+> Use code **`GITHUB20`** for **20% off** any Pro toolkit or the **[Complete 6-in-1 PowerShell Suite](https://smitht365.gumroad.com/l/pkbvs?utm_source=github&utm_medium=readme&utm_campaign=ollama_fit)** (`$49` -> `$39.20`, 14-day refund guarantee).  
+> Updates & Windows 11 local AI benchmarks on X: **[@smitht365](https://x.com/smitht365)**
